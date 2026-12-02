@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="40" viewBox="0 0 158 40" role="img" aria-labelledby="title">
+  <title id="title">IncluJob</title>
+  <view id="icone" viewBox="0 0 40 40"/>
+  <defs>
+    <symbol id="marca" viewBox="0 0 40 40">
+      <path d="M14 12V9a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v3" fill="none" stroke="#14283E" stroke-width="3"/>
+      <rect x="2" y="10" width="36" height="26" rx="8" fill="#239B80"/>
+      <circle cx="20" cy="18" r="3" fill="#FFFFFF"/>
+      <path d="m10 21 7 5a5 5 0 0 0 6 0l7-5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+  <use href="#marca" width="40" height="40"/>
+  <!-- Letreiramento vetorial para manter as proporções em qualquer navegador. -->
+  <g fill="none" stroke="#14283E" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M49 10v20"/>
+    <path d="M57 17v13m0-8c0-7 11-8 11 0v8"/>
+    <path d="M84 18.5a7 7 0 1 0 0 10"/>
+    <path d="M91 9v21"/>
+    <path d="M99 17v8c0 8 11 7 11 0m0-8v13"/>
+    <path d="M123 10v14c0 7-6 9-10 5"/>
+    <ellipse cx="132.5" cy="23.5" rx="5.7" ry="6.7"/>
+    <path d="M143 9v21m0-6.5c0-9 9-9 9 0s-9 9-9 0"/>
+  </g>
+</svg>
